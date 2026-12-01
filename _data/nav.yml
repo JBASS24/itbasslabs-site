@@ -1,0 +1,11 @@
+# Main menu. Add a page here to show it in the header.
+- title: "Private AI"
+  url: "/private-ai/"
+- title: "Papertriage"
+  url: "https://papertriage.com/"
+- title: "Partner solutions"
+  url: "/partners/"
+- title: "Enterprise & SAP"
+  url: "/enterprise/"
+- title: "Clients"
+  url: "/clients/"

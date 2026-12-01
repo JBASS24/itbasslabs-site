@@ -1,0 +1,7 @@
+<header><div class="bar">
+<a class="logo" href="/">ITBASS<span class="pill">LABS</span></a>
+<nav class="main" aria-label="Main">
+{% for item in site.data.nav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+{% endfor %}<a class="btn sm" href="{% if page.url == '/' %}#contact{% else %}/#contact{% endif %}">Talk to us</a>
+</nav>
+</div></header>

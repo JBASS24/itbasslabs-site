@@ -1,0 +1,24 @@
+# Footer link columns.
+products:
+  - title: "ITBASS Private AI"
+    url: "/private-ai/"
+  - title: "Papertriage"
+    url: "https://papertriage.com/"
+  - title: "SPIN and SPIN+ by Eurolabs"
+    url: "/partners/"
+  - title: "Enterprise and SAP"
+    url: "/enterprise/"
+  - title: "Clients"
+    url: "/clients/"
+legal:
+  - title: "Privacy policy"
+    url: "/legal/#privacy"
+  - title: "Cookie policy"
+    url: "/legal/#cookies"
+  - title: "Legal notice"
+    url: "/legal/"
+contact:
+  - title: "sales@itbassconsulting.com"
+    url: "mailto:sales@itbassconsulting.com"
+  - title: "LinkedIn"
+    url: "https://www.linkedin.com/company/itbass-consulting/"

@@ -1,0 +1,8 @@
+<div class="base">
+<footer><div class="wrap fgrid">
+<div><div class="logo">ITBASS<span class="pill">LABS</span></div><p class="m">The product and AI branch of <a href="https://itbassconsulting.com/">ITBass Consulting SLU</a>, Escaldes-Engordany, Andorra</p><p class="m">© {{ site.time | date: '%Y' }} ITBass Consulting SLU</p></div>
+<nav aria-label="Products"><b>Products</b>{% for l in site.data.footer.products %}<a href="{{ l.url }}">{{ l.title | escape }}</a>{% endfor %}</nav>
+<nav aria-label="Legal"><b>Legal</b>{% for l in site.data.footer.legal %}<a href="{{ l.url }}">{{ l.title | escape }}</a>{% endfor %}</nav>
+<nav aria-label="Contact"><b>Contact</b>{% for l in site.data.footer.contact %}<a href="{{ l.url }}"{% if l.url contains 'linkedin' %} rel="noopener"{% endif %}>{{ l.title | escape }}</a>{% endfor %}</nav>
+</div></footer>
+</div>
