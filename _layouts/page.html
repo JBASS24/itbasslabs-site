@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<div class="top sub">
+<div class="wrap hero solo">
+<div><h1>{{ page.hero.title }}</h1><p class="lead">{{ page.hero.lead }}</p>{% if page.hero.actions %}<div class="acts">{% for a in page.hero.actions %}<a class="btn{% if a.ghost %} ghost{% endif %}" href="{{ a.url }}">{{ a.label }}</a>{% endfor %}</div>{% endif %}</div>
+</div>
+{% include ridge.html %}{% if page.hero.facts %}<div class="base"><dl class="wrap facts {{ page.hero.facts_class }}">{% for f in page.hero.facts %}<div><dt>{{ f.term }}</dt><dd>{{ f.text }}</dd></div>{% endfor %}</dl></div>
+{% endif %}</div>
+{{ content }}

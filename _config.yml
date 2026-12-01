@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll.
+# Shared parts live in _layouts (page shell), _includes (header, footer, ridge) and _data (menu and footer links).
+url: "https://itbasslabs.com"
+exclude:
+  - README.md
