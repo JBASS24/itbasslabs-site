@@ -1,10 +1,11 @@
 ---
 layout: default
 ---
-<div class="top sub">
-<div class="wrap hero solo">
+{% assign look = page.hero.look | default: 'plain' %}<div class="top sub look-{{ look }}">
+<div class="wrap hero solo{% if page.hero.art %} has-art{% endif %}">
 <div><h1>{{ page.hero.title }}</h1><p class="lead">{{ page.hero.lead }}</p>{% if page.hero.actions %}<div class="acts">{% for a in page.hero.actions %}<a class="btn{% if a.ghost %} ghost{% endif %}" href="{{ a.url }}">{{ a.label }}</a>{% endfor %}</div>{% endif %}</div>
+{% if page.hero.art %}<div class="art art-{{ page.hero.art }}" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>{% if page.hero.sticker %}<span class="stk">{{ page.hero.sticker }}</span>{% endif %}</div>{% endif %}
 </div>
-{% include ridge.html %}{% if page.hero.facts %}<div class="base"><dl class="wrap facts {{ page.hero.facts_class }}">{% for f in page.hero.facts %}<div><dt>{{ f.term }}</dt><dd>{{ f.text }}</dd></div>{% endfor %}</dl></div>
+{% if page.hero.facts %}<dl class="wrap facts lite {{ page.hero.facts_class }}">{% for f in page.hero.facts %}<div><dt>{{ f.term }}</dt><dd>{{ f.text }}</dd></div>{% endfor %}</dl>
 {% endif %}</div>
 {{ content }}
