@@ -14,3 +14,10 @@ if(!('IntersectionObserver' in window)){return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
 [].forEach.call(els,function(el){el.classList.add('rv');io.observe(el)});
 })();
+(function(){
+var bar=document.querySelector('.bar'),b=bar&&bar.querySelector('.burger');if(!b)return;
+var set=function(o){bar.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')};
+b.addEventListener('click',function(){set(!bar.classList.contains('open'))});
+bar.addEventListener('click',function(e){if(e.target.closest('nav.main a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bar.classList.contains('open')){set(false);b.focus()}});
+})();
